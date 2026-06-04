@@ -7,7 +7,6 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 
 load_dotenv(Path(__file__).parent / ".env")
 
-
 class TeamState(TypedDict):
     team_info: str
     project_info: str
@@ -16,14 +15,10 @@ class TeamState(TypedDict):
     risk_analysis: str
     final_report: str
 
-
-
 llm = ChatGoogleGenerativeAI(
     model="gemini-2.5-flash",
     temperature=0.3
 )
-
-
 def analyze_skills(state: TeamState):
     prompt = f"""
 Analyze the team skills for this project.
