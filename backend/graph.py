@@ -1,7 +1,11 @@
 from typing import TypedDict
+from pathlib import Path
 
+from dotenv import load_dotenv
 from langgraph.graph import StateGraph, END
 from langchain_google_genai import ChatGoogleGenerativeAI
+
+load_dotenv(Path(__file__).parent / ".env")
 
 
 class TeamState(TypedDict):
