@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TeamIQ AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>TeamIQ AI</h1>
+  <p>AI Team Risk Assistant</p>
+
+  <label>Team Info</label>
+  <textarea id="teamInfo" placeholder="Example: Maltine - Python, LangGraph..."></textarea>
+
+  <label>Project Info</label>
+  <textarea id="projectInfo" placeholder="Example: Build an AI dashboard in 8 weeks..."></textarea>
+
+  <label>Weekly Update</label>
+  <textarea id="weeklyUpdate" placeholder="Example: Backend delayed, frontend started..."></textarea>
+
+  <button onclick="analyze()">Analyze Project</button>
+
+  <h2>AI Report</h2>
+  <pre id="result"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
