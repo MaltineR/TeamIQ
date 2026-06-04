@@ -5,23 +5,36 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>TeamIQ AI</h1>
-  <p>AI Team Risk Assistant</p>
+    <div class="container">
+        <h1>🚀 TeamIQ AI</h1>
+        <p class="subtitle">
+            AI-Powered Team Risk & Project Analysis Assistant
+        </p>
 
-  <label>Team Info</label>
-  <textarea id="teamInfo" placeholder="Example: Maltine - Python, LangGraph..."></textarea>
+        <label>Team Information</label>
+        <textarea id="teamInfo"
+            placeholder="Maltine - Python, LangGraph&#10;Mika - Frontend&#10;John - Backend"></textarea>
 
-  <label>Project Info</label>
-  <textarea id="projectInfo" placeholder="Example: Build an AI dashboard in 8 weeks..."></textarea>
+        <label>Project Information</label>
+        <textarea id="projectInfo"
+            placeholder="Build TeamIQ AI in 8 weeks"></textarea>
 
-  <label>Weekly Update</label>
-  <textarea id="weeklyUpdate" placeholder="Example: Backend delayed, frontend started..."></textarea>
+        <label>Weekly Update</label>
+        <textarea id="weeklyUpdate"
+            placeholder="Backend completed. Frontend started. No blockers."></textarea>
 
-  <button onclick="analyze()">Analyze Project</button>
+        <button onclick="analyzeProject()">
+            Analyze Project
+        </button>
 
-  <h2>AI Report</h2>
-  <pre id="result"></pre>
+        <div class="result-card">
+            <h2>📊 AI Report</h2>
+            <pre id="result">
+Your analysis will appear here...
+            </pre>
+        </div>
+    </div>
 
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
