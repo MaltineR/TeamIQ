@@ -1,4 +1,4 @@
-# TeamIQ AI 🚀
+# TeamIQ AI 
 
 ## Overview
 
