@@ -21,7 +21,10 @@ class AnalyzeRequest(BaseModel):
     team_info: str
     project_info: str
     weekly_update: str
-
+    
+@api.get("/")
+def home():
+    return {"message": "TeamIQ backend is running"}
 
 @api.post("/analyze")
 def analyze_project(data: AnalyzeRequest):
